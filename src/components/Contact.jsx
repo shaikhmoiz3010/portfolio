@@ -147,7 +147,7 @@ const ContactInfo = () => {
 
 const ResumeDownloadButton = () => (
   <motion.a
-    href="/resume.pdf"
+    href="/Resume.pdf"
     download="Abdul-Moiz-Shakeel-Shaikh-Resume.pdf"
     initial={{ opacity: 0, y: 20 }}
     whileInView={{ opacity: 1, y: 0 }}
